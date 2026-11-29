@@ -1,0 +1,7 @@
+# Statistical run: fixed seed, 1000 incident 1 GeV electrons
+/random/setSeeds 314159 271828
+/run/verbose 1
+/event/verbose 0
+/tracking/verbose 0
+/run/printProgress 100
+/run/beamOn 1000

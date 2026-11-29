@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(EMShowerPb LANGUAGES CXX)
+find_package(Geant4 11.4 REQUIRED ui_all vis_all)
+include(${Geant4_USE_FILE})
+add_executable(emshower src/main.cc)
+target_compile_features(emshower PRIVATE cxx_std_17)
+target_link_libraries(emshower PRIVATE ${Geant4_LIBRARIES})

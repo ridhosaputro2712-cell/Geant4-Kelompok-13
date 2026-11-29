@@ -1,0 +1,22 @@
+Completed events: 1000
+Primary: electron, nominal kinetic energy 1000 MeV
+Pb geometry: 20 x 20 x 20 cm, 40 layers of 5 mm
+Physics: FTFP_BERT + EM option4; range cut 0.1 mm
+
+Shower maximum (mean energy deposition, bin center): 2.25 cm = 4.009 X0
+Peak layer mean: 115.3149 +/- 1.1793 MeV/primary
+Depth discretization: +/- 0.25 cm (half-bin width, not statistical uncertainty)
+Theoretical approximate electron shower maximum: 2.471 cm
+
+Mean total Pb deposition: 990.9641 +/- 0.5310 MeV/primary
+Ratio to nominal incident kinetic energy: 99.096 % (not a full energy-balance audit)
+
+Electrons: total 1686190; mean 1686.1900 +/- 2.2201 births/primary
+Positrons: total 61563; mean 61.5630 +/- 0.1749 births/primary
+Photons: total 1220587; mean 1220.5870 +/- 1.6834 births/primary
+
+SEM = sample standard deviation / sqrt(N).
+Secondary count: new e-, e+ and gamma generated during steps in Pb, excluding primary; dependent on production cuts.
+The theoretical maximum is a reference, not a simulated value.
+Validation: all event/layer IDs unique, all 40 layers present per event, nonnegative finite scores, totals consistent.
+Reference: https://pdg.lbl.gov/2025/AtomicNuclearProperties/HTML/lead_Pb.html
